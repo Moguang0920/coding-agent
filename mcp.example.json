@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "C:/path/to/allowed/dir"]
+    },
+    "git": {
+      "command": "uvx",
+      "args": ["mcp-server-git", "--repository", "C:/path/to/repo"]
+    },
+    "remote-example": {
+      "url": "http://localhost:3000/mcp",
+      "headers": { "Authorization": "Bearer your-token" },
+      "backup": {
+        "url": "http://localhost:3001/mcp",
+        "headers": { "Authorization": "Bearer your-backup-token" }
+      }
+    }
+  }
+}

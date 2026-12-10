@@ -1,0 +1,9 @@
+FROM python:3.12-slim
+
+WORKDIR /image
+
+COPY requirements.txt /image/requirements.txt
+RUN python -m pip install --no-cache-dir -r /image/requirements.txt \
+    && python -m pip install --no-cache-dir pytest
+
+WORKDIR /workspace

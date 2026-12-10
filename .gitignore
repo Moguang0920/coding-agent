@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.agent/
+.workbuddy/
+
+# Generated eval / diagnostic dumps (not source)
+*.txt
+!requirements.txt
